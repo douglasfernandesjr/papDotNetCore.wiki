@@ -1,1 +1,32 @@
-sss
+# Acesso a Dados
+
+A proposta é adicionar validações para os objetos da nossa API Rest Simples.
+
+Referência: [Spring REST Validation Example](https://www.mkyong.com/spring-boot/spring-rest-validation-example/)
+
+Começamos este passo na branch [topicos/t8/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t8/p1).
+
+Inicialmente foi feita uma limpeza no código para tira arquivos necessários, e referências que não estavam sendo usada, para fazer as mesma alteraçoes veja a [DIFF com a branch anterior](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t7/p3...topicos/t8/p1)
+
+## Passo a Passo 1
+Para adicionar a validação simples, será necessário adicionar a _annotation_ _@Valid_ no parametro de entrada. Depois destas alterações, chamadas inválidas irão retornar um objeto padrão de erro especificando as pendências.
+
+1. Altere o controller _ApiClientController_, para adicionar _@Valid_. [DIFF alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p1...topicos/t8/p2#diff-ccc2febc9b7f61dc3245e949678d33cb) [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p2/demo/src/main/java/com/example/demo/controller/ApiClientController.java).
+
+Branch final [topicos/t8/p2](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t7/p1).
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p1...topicos/t8/p2)
+
+## Passo a Passo 2
+Agora vamos fazer um validador customizado, para validar o campo phone do cadastro.
+
+1. Criar a package: _com.example.demo.model.validators_.
+2. Dentro da package _com.example.demo.model.validators_, crie uma nova @interface _Phone_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p3/demo/src/main/java/com/example/demo/model/validators/Phone.java).
+3. Dentro da package _com.example.demo.model.validators_, crie uma nova classe _PhoneValidator_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p3/demo/src/main/java/com/example/demo/model/validators/PhoneValidator.java).
+4. Atualize o modelo _ClientCreateRequest_, para adicionar a nova validação. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p3/demo/src/main/java/com/example/demo/model/request/ClientCreateRequest.java).
+
+Branch final [topicos/t8/p3](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t8/p3).
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p2...topicos/t8/p3)
+
+
+Siga para o próximo tópico: [Spring Security](https://github.com/douglasfernandesjr/papSpringBoot/wiki/08_resttests)
+
