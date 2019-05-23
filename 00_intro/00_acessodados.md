@@ -11,9 +11,18 @@ Vamos começar criando o projeto básico:
 3. No _Solution name:_ digite: **AcessoDados**.
 4. No _Name:_ digite: **AcessoDados.ConsoleApp**.
 
-
-
 ![Criando o novo Projeto](imgs/00_newconsoleapp.png)
+
+**Importante**: O projeto deve ser criado na versão 2.1 do dotnet core. Para confirmar, abra o arquivo AcessoDados.ConsoleApp.csproj, e verifica se existe a seguinte linha:
+
+`<TargetFramework>netcoreapp2.1</TargetFramework>`
+
+Branch final [topicos/t1/p2](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t1/p2).
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t1/p1...topicos/t1/p2)
+
+## Passo a Passo 2
+Vamos criar um projeto secundário para criar nosso _DAL ( Data Access Layer)_.
+
 
 A proposta é adicionar validações para os objetos da nossa API Rest Simples.
 
