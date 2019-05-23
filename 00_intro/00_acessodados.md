@@ -1,5 +1,20 @@
 # Acesso a Dados
 
+Neste exemplos será demonstrada o acesso a dados através de duas maneiras: _ADO.NET_ e _Entity Framework_.
+
+Começamos este passo na branch [topicos/t1/p1](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t1/p1), que é uma branch vazia.
+
+## Passo a Passo 1
+Vamos começar criando o projeto básico:
+1. Através do Visual Studio: _File -> New -> Project_
+2. Na tela selecione .NET Core (Dentro de Visual C#), escolha a opção Console APP (.NET Core). 
+3. No _Solution name:_ digite: **AcessoDados**.
+4. No _Name:_ digite: **AcessoDados.ConsoleApp**.
+
+
+
+![Criando o novo Projeto](imgs/00_newconsoleapp.png)
+
 A proposta é adicionar validações para os objetos da nossa API Rest Simples.
 
 Referência: [Spring REST Validation Example](https://www.mkyong.com/spring-boot/spring-rest-validation-example/)
