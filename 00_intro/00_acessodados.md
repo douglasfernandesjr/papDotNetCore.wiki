@@ -23,6 +23,23 @@ Para ver as alterações completas [DIFF das alterações](https://github.com/do
 ## Passo a Passo 2
 Vamos criar um projeto secundário para criar nosso _DAL ( Data Access Layer)_.
 
+1. Clique com o botão diretou na solution, e escolha as opções _ADD -> New Project _
+
+![Add New Project](imgs/01_newproject_menu.png)
+
+2. Na tela selecione .NET Core (Dentro de Visual C#), escolha a opção Class Library (.NET Core). 
+3. No _Name:_ digite: **AcessoDados.DAL**.
+
+![New Project - AcessoDados.DAL ](imgs/02_newproject.png)
+
+**Importante**: O projeto deve ser criado na versão 2.1 do dotnet core. Para confirmar, abra o arquivo AcessoDados.ConsoleApp.csproj, e verifica se existe a seguinte linha:
+
+`<TargetFramework>netcoreapp2.1</TargetFramework>`
+
+Branch final [topicos/t1/p3](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t1/p3).
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t1/p2...topicos/t1/p3)
+__
+
 
 A proposta é adicionar validações para os objetos da nossa API Rest Simples.
 
