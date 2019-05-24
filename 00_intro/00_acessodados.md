@@ -1,6 +1,6 @@
 # Acesso a Dados
 
-Neste exemplos será demonstrada o acesso a dados através de duas maneiras: _ADO.NET_ e _Entity Framework_.
+Neste exemplo será demonstrada o acesso a dados através do _ADO.NET_.
 
 Começamos este passo na branch [topicos/t1/p1](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t1/p1), que é uma branch vazia.
 
