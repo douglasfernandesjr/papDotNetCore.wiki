@@ -40,41 +40,26 @@ Branch final [topicos/t1/p3](https://github.com/douglasfernandesjr/papDotNetCore
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t1/p2...topicos/t1/p3)
 
 ## Passo a Passo 3 - Ado.NET
-**Importante**: Será utilizada uma base SQL Server para os teste a partir deste ponto. Para construção de sua própria base de dados, que pode ser feita em SQL Server Express, utilize os seguines arquivos:  [Criação da estrutura do banco](files/sample-model.sql) e [Massa de dados Inícial](files/sample-data.sql).
+**Importante**: Será utilizada uma base SQL Server para os teste a partir deste ponto. Para construção de sua própria base de dados, que pode ser feita em SQL Server Express, utilize os seguintes arquivos:  [Criação da estrutura do banco](files/sample-model.sql) e [Massa de dados Inícial](files/sample-data.sql).
 
 
-### AcessoDados.DAL
+### Projeto AcessoDados.DAL
 1. Vamos começar no projeto _AcessoDados.DAL_.
-2. Através do [NuGet](https://docs.microsoft.com/pt-br/nuget/quickstart/install-and-use-a-package-in-visual-studio) dentro do visual studio, adicione a referência ao pacote  _System.Data.SqlClient_
+2. Através do [NuGet](https://docs.microsoft.com/pt-br/nuget/quickstart/install-and-use-a-package-in-visual-studio) dentro do Visual Studio, adicione a referência ao pacote  _System.Data.SqlClient_.
+3. Adicione a pasta _AdoNet_, aonde iremos criar os nossos arquivos
+4. Dentro da pasta _AdoNet_, crie uma nova classe _CustomerSQLModel_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t1/p4/AcessoDados/AcessoDados.DAL/AdoNet/CustomerSQLModel.cs).
+5. Dentro da pasta _AdoNet_, crie uma nova classe _ConexaoSimples_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t1/p4/AcessoDados/AcessoDados.DAL/AdoNet/ConexaoSimples.cs).
+6. Coloquei a string de conexão para o banco de dados que providênciou.
+
+### Projeto AcessoDados.ConsoleApp
+1. Vamos começar no projeto _AcessoDados.ConsoleApp_.
+2. Adicione o projeto _AcessoDados.DAL_ como referência.
+3. Vamos alterar o arquivo _Program.cs_, para instânciar o objeto de conexão com o banco, e exibir os resultado.   [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t1/p3...topicos/t1/p4#diff-85ace1d345cf77bca9c2f680739c3860) [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t1/p4/AcessoDados/AcessoDados.ConsoleApp/Program.cs).
 
 
-A proposta é adicionar validações para os objetos da nossa API Rest Simples.
-
-Referência: [Spring REST Validation Example](https://www.mkyong.com/spring-boot/spring-rest-validation-example/)
-
-Começamos este passo na branch [topicos/t8/p1](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t8/p1).
-
-Inicialmente foi feita uma limpeza no código para tira arquivos necessários, e referências que não estavam sendo usada, para fazer as mesma alteraçoes veja a [DIFF com a branch anterior](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t7/p3...topicos/t8/p1)
-
-## Passo a Passo 1
-Para adicionar a validação simples, será necessário adicionar a _annotation_ _@Valid_ no parametro de entrada. Depois destas alterações, chamadas inválidas irão retornar um objeto padrão de erro especificando as pendências.
-
-1. Altere o controller _ApiClientController_, para adicionar _@Valid_. [DIFF alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p1...topicos/t8/p2#diff-ccc2febc9b7f61dc3245e949678d33cb) [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p2/demo/src/main/java/com/example/demo/controller/ApiClientController.java).
-
-Branch final [topicos/t8/p2](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t7/p1).
-Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p1...topicos/t8/p2)
-
-## Passo a Passo 2
-Agora vamos fazer um validador customizado, para validar o campo phone do cadastro.
-
-1. Criar a package: _com.example.demo.model.validators_.
-2. Dentro da package _com.example.demo.model.validators_, crie uma nova @interface _Phone_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p3/demo/src/main/java/com/example/demo/model/validators/Phone.java).
-3. Dentro da package _com.example.demo.model.validators_, crie uma nova classe _PhoneValidator_. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p3/demo/src/main/java/com/example/demo/model/validators/PhoneValidator.java).
-4. Atualize o modelo _ClientCreateRequest_, para adicionar a nova validação. [Arquivo final](https://github.com/douglasfernandesjr/papSpringBoot/blob/topicos/t8/p3/demo/src/main/java/com/example/demo/model/request/ClientCreateRequest.java).
-
-Branch final [topicos/t8/p3](https://github.com/douglasfernandesjr/papSpringBoot/tree/topicos/t8/p3).
-Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papSpringBoot/compare/topicos/t8/p2...topicos/t8/p3)
+Branch final [topicos/t1/p4](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t1/p4).
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t1/p3...topicos/t1/p4).
 
 
-Siga para o próximo tópico: [Spring Security](https://github.com/douglasfernandesjr/papSpringBoot/wiki/08_resttests)
+
 
