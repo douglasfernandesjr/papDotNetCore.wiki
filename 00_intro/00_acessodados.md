@@ -38,7 +38,14 @@ Vamos criar um projeto secundário para criar nosso _DAL ( Data Access Layer)_.
 
 Branch final [topicos/t1/p3](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t1/p3).
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t1/p2...topicos/t1/p3)
-__
+
+## Passo a Passo 3 - Ado.NET
+**Importante**: Será utilizada uma base SQL Server para os teste a partir deste ponto. Para construção de sua própria base de dados, que pode ser feita em SQL Server Express, utilize os seguines arquivos:  [Criação da estrutura do banco](files/sample-model.sql) e [Massa de dados Inícial](files/sample-data.sql).
+
+
+### AcessoDados.DAL
+1. Vamos começar no projeto _AcessoDados.DAL_.
+2. Através do [NuGet](https://docs.microsoft.com/pt-br/nuget/quickstart/install-and-use-a-package-in-visual-studio) dentro do visual studio, adicione a referência ao pacote  _System.Data.SqlClient_
 
 
 A proposta é adicionar validações para os objetos da nossa API Rest Simples.
