@@ -49,7 +49,7 @@ Para ver as alterações completas [DIFF das alterações](https://github.com/do
 3. Adicione a pasta _AdoNet_, aonde iremos criar os nossos arquivos
 4. Dentro da pasta _AdoNet_, crie uma nova classe _CustomerSQLModel_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t1/p4/AcessoDados/AcessoDados.DAL/AdoNet/CustomerSQLModel.cs).
 5. Dentro da pasta _AdoNet_, crie uma nova classe _ConexaoSimples_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t1/p4/AcessoDados/AcessoDados.DAL/AdoNet/ConexaoSimples.cs).
-6. Coloquei a string de conexão para o banco de dados que providênciou.
+6. Coloquem a string de conexão para o banco de dados que providênciou.
 
 ### Projeto AcessoDados.ConsoleApp
 1. Vamos começar no projeto _AcessoDados.ConsoleApp_.
