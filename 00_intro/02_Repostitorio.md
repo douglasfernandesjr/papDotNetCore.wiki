@@ -16,6 +16,9 @@ Vamos criar um repositório simples para fazer algumas operações básicas.
 1. Vamos alterar o projeto _AcessoDados.ConsoleApp_.
 2. Vamos alterar o arquivo _Program.cs_, para instânciar o objeto de conexão com o banco, e exibir os resultado.   [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t2/p2...topicos/t3/p1#diff-85ace1d345cf77bca9c2f680739c3860)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t3/p1/AcessoDados/AcessoDados.ConsoleApp/Program.cs).
 
+Branch final [topicos/t3/p1](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t3/p1).
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t2/p2...topicos/t3/p1).
+
 ## Passo a Passo 2 - Repositório Genérico
 
 Vamos criar um repositório genérico para fazer algumas operações básicas reutilizáveis.
@@ -28,3 +31,21 @@ Vamos criar um repositório genérico para fazer algumas operações básicas re
 ### Projeto AcessoDados.ConsoleApp
 1. Vamos alterar o projeto _AcessoDados.ConsoleApp_.
 2. Vamos alterar o arquivo _Program.cs_, para instânciar o objeto de conexão com o banco, e exibir os resultado.   [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t3/p1...topicos/t3/p2#diff-85ace1d345cf77bca9c2f680739c3860)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t3/p2/AcessoDados/AcessoDados.ConsoleApp/Program.cs).
+
+Branch final [topicos/t3/p2](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t3/p2).
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t3/p1...topicos/t3/p2).
+
+## Passo a Passo 3 - Corrigindo coluna.
+Na entidade de _Responsavel_ a propriedade _Nome_ deveria estar como _string_, e está como _int_ 😱. Mas podermos as migrations para corrigir isso!
+1. Na pasta _EntityCodeFirst.Modelos_, altere a classe _Responsavel_.[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t3/p2...topicos/t3/p3#diff-c83e3620ca6dc8289e210a2eb9722ba5) [Arquivo Final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t3/p3/AcessoDados/AcessoDados.DAL/EntityCodeFirst/Modelos/Responsavel.cs).
+2. Abra o _Package Manager Console_, mude o _Default project_: Para _AcessoDados.DAL_. execute os comandos: 
+
+    `Add-Migration CorrigirColuna -Context CodeFirstDBContext`
+
+    Este comando irá criar a pasta _Migrations_, com os seguintes arquivos dentro: _20190528181408_CorrigirColuna.cs_ e _20190528181408_CorrigirColuna.Designer.cs_.
+
+3. Abra o _Package Manager Console_, mude o _Default project_: Para _AcessoDados.DAL_. execute os comandos: 
+
+    `Update-Database -Context CodeFirstDBContext`
+
+    Este comando irá criar as tabelas no banco de dados.
