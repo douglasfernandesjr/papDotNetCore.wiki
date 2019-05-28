@@ -2,7 +2,7 @@
 
 Neste exemplo vamos criar um exemplo básico de repositório para manipulação de dados, e a criação de um repositório genérico.
 
-Começamos este passo na branch [topicos/t2/p2](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t1/p4).
+Começamos este passo na branch [topicos/t2/p2](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t2/p2.
 
 ## Passo a Passo 1 - Repositórios Básicos
 
