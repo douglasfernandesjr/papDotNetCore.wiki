@@ -39,7 +39,7 @@ Vamos criar a projeto de API, junto com o restante da estrutura do projeto BLL (
 3. Adicione o projeto _AcessoDados.DL_ como referência.
 4. Clique com o botão direito no projeto _AcessoDados.API_, e escolha a _Set as StartUp Project_
 
-Branch final [topicos/t4/p1](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t1/p4).
+Branch final [topicos/t4/p1](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t4/p1).
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t3/p4...topicos/t4/p1).
 
 ## Passo a Passo 2 - Swagger + API de Categorias
@@ -63,6 +63,9 @@ Vamos criar nossa primeira API, de Listagem de categorias
 
 Execute o projeto, e acesse _/swagger_ para ver a API publicada.
 
+Branch final [topicos/t4/p2](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t4/p2).
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p1...topicos/t4/p2).
+
 ## Passo a Passo 3 - Repositório com Injeção de Dependências
 
 Vamos alterar os repositórios usar a estrutura de injeção de dependência, ter algumas simplificações, e conseguir ter acesso ao usuário que está logado.
@@ -76,11 +79,9 @@ Vamos alterar os repositórios usar a estrutura de injeção de dependência, te
 ### Projeto AcessoDados.BLL
 1. Vamos atualizar o arquivo _CategoriaService_, para utilizar a estrutura de injeção de dependência através do construtor.[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p2...topicos/t4/p3#diff-85dd2432c8a200cc66725acb18da2a46) [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p2/AcessoDados/AcessoDados.BLL/Services/CategoriaService.cs).
 
-
 ### Projeto AcessoDados.API
 1. Vamos alterar o arquivo _Startup.cs_, para configurar as injeções de dependência.  [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p2...topicos/t4/p3#diff-5cc4d69e8b4b1b78ecb7a4a91031065d)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p3/AcessoDados/AcessoDados.API/Startup.cs).
 2. Vamos alterar a classe _CategoriasController_, para usar a estrutura de injeção de dependências. [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p2...topicos/t4/p3#diff-8485c0093783224dfdc8de4d91ce63dd) [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p3/AcessoDados/AcessoDados.API/Controllers/CategoriasController.cs).
-
 
 
 ### Projeto AcessoDados.ConsoleApp
@@ -88,4 +89,34 @@ Vamos alterar os repositórios usar a estrutura de injeção de dependência, te
 
 Execute o projeto, e acesse _/swagger_ para ver a API publicada.
 
-## PAsso a Passo 4 - API de Vídeos
+Branch final [topicos/t4/p3](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t4/p3).
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p2...topicos/t4/p3).
+
+## Passo a Passo 4 - API de Vídeos
+
+Vamos criar nossa primeira API, de Listagem de categorias
+
+### Projeto AcessoDados.DL
+1. Adicione a pasta _API_. 
+2. Dentro da pasta _API_, Adicione a pasta _Request_. 
+3. Dentro da pasta _API.Request_, adicione a classe _VideoCreateRequest_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p4/AcessoDados/AcessoDados.DL/API/Request/VideoCreateRequest.cs).
+4. Dentro da pasta _API.Response_, adicione a classe _ResponsavelResponseModel_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p4/AcessoDados/AcessoDados.DL/API/Response/ResponsavelResponseModel.cs).
+5. Dentro da pasta _API.Response_, adicione a classe _VideoResponseModel_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p4/AcessoDados/AcessoDados.DL/API/Response/VideoResponseModel.cs).
+
+### Projeto AcessoDados.DAL
+3. Vamos atualizar o arquivo  _RepositorioVideos.cs_, para criar um novo método de listagem. 
+[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p3...topicos/t4/p4#diff-6077b056fccf080584a9d4fe482aa22c)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p4/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioVideos.cs).
+
+### Projeto AcessoDados.BLL
+1. Dentro da pasta _Services_, adicione a classe _VideoService_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p4/AcessoDados/AcessoDados.BLL/Services/VideoService.cs).
+
+### Projeto AcessoDados.API
+1. Vamos alterar o arquivo _Startup.cs_, para configurar o _VideoService_ na injeção de dependência.   [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p3...topicos/t4/p4#diff-5cc4d69e8b4b1b78ecb7a4a91031065d)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p4/AcessoDados/AcessoDados.API/Startup.cs).
+1. Dentro da pasta _Controllers_, adicione a classe _VideosController_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p4/AcessoDados/AcessoDados.API/Controllers/VideosController.cs).
+
+
+
+Execute o projeto, e acesse _/swagger_ para ver a API publicada.
+
+Branch final [topicos/t4/p4](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t4/p4).
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p3...topicos/t4/p4).
