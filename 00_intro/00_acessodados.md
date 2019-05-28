@@ -23,7 +23,7 @@ Para ver as alterações completas [DIFF das alterações](https://github.com/do
 ## Passo a Passo 2
 Vamos criar um projeto secundário para criar nosso _DAL ( Data Access Layer)_.
 
-1. Clique com o botão diretou na solution, e escolha as opções _ADD -> New Project _
+1. Clique com o botão direito na solution, e escolha a opção _ADD -> New Project _
 
 ![Add New Project](imgs/01_newproject_menu.png)
 

@@ -8,15 +8,58 @@ Começamos este passo na branch [topicos/t3/p4](https://github.com/douglasfernan
 
 Vamos criar a projeto de API, junto com o restante da estrutura do projeto BLL ( regras de negócio ) e DL ( Modelos e Classes)
 
-1. Clique com o botão diretou na solution, e escolha as opções _ADD -> New Project_
+1. Clique com o botão direito na solution, e escolha a opção _ADD -> New Project_
 -  Na tela selecione .NET Core (Dentro de Visual C#), escolha a opção Class Library (.NET Core). 
 -  No _Name:_ digite: **AcessoDados.BLL**.
-1. Clique com o botão diretou na solution, e escolha as opções _ADD -> New Project_
+2. Clique com o botão direito na solution, e escolha a opção _ADD -> New Project_
 -  Na tela selecione .NET Core (Dentro de Visual C#), escolha a opção Class Library (.NET Core). 
--  No _Name:_ digite: **AcessoDados.BLL**.
+-  No _Name:_ digite: **AcessoDados.DL**.
+3. Clique com o botão direito na solution, e escolha a opção _ADD -> New Project_
+-  Na tela selecione .NET Core (Dentro de Visual C#), escolha a opção ASP.NET Core Web Application. 
+-  No _Name:_ digite: **AcessoDados.API**.
+-  Confirme que a versão está como ASP.NET Core 2.1
+-  Escolha o modelo _API_
+-  Em _Authentication_ deixe a configuração **No Authentication**.
+-  Clique em OK.
 
+### Projeto AcessoDados.DAL
+1. Adicione o projeto _AcessoDados.DL_ como referência.
+2. Através do _NuGet_, vá a aba de pacotes instalados _Installed_. Volte a versões dos seguintes pacotes para a 2.1.11, isso é portante para a compatiblidade com a versão da API, com o ASP.NET Core 2.1 ( Faça na ordem).
+-  _Microsoft.EntityFrameworkCore.SqlServer_
+-  _Microsoft.EntityFrameworkCore.Tools_
+-  _Microsoft.EntityFrameworkCore.Design_
+
+### Projeto AcessoDados.BLL
+1. Adicione o projeto _AcessoDados.DAL_ como referência.
+2. Adicione o projeto _AcessoDados.DL_ como referência.
+
+### Projeto AcessoDados.API
+1. Adicione o projeto _AcessoDados.BLL_ como referência.
+2. Adicione o projeto _AcessoDados.DAL_ como referência.
+3. Adicione o projeto _AcessoDados.DL_ como referência.
+4. Clique com o botão direito no projeto _AcessoDados.API_, e escolha a _Set as StartUp Project_
+
+Branch final [topicos/t4/p1](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t1/p4).
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t3/p4...topicos/t4/p1).
 
 ## Passo a Passo 2 - Swagger + API de Categorias
+
+Vamos criar nossa primeira API, de Listagem de categorias
+
+### Projeto AcessoDados.DL
+1. Adicione a pasta _API_. 
+2. Dentro da pasta _API_, Adicione a pasta _Response_. 
+3. Dentro da pasta _API.Response_, adicione a classe _CategoriaResponseModel_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p2/AcessoDados/AcessoDados.DL/API/Response/CategoriaResponseModel.cs).
+
+### Projeto AcessoDados.BLL
+1. Adicione a pasta _Services_. 
+2. Dentro da pasta _Services_, adicione a classe _CategoriaService_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p2/AcessoDados/AcessoDados.BLL/Services/CategoriaService.cs).
+
+
+### Projeto AcessoDados.API
+1. Dentro da pasta _Controllers_, adicione a classe _CategoriasController_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p2/AcessoDados/AcessoDados.API/Controllers/CategoriasController.cs).
+2. Através do _NuGet_ adicione o pacote _Swashbuckle.AspNetCore_.
+3. Vamos alterar o arquivo _Startup.cs_, para configurar o swagger na aplicação.   [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p1...topicos/t4/p2#diff-85ace1d345cf77bca9c2f680739c3860)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p2/AcessoDados/AcessoDados.API/Startup.cs).
 
 ## Passo a Passo 3 - Repositório com Injeção de Dependências
 
