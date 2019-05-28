@@ -59,8 +59,31 @@ Vamos criar nossa primeira API, de Listagem de categorias
 ### Projeto AcessoDados.API
 1. Dentro da pasta _Controllers_, adicione a classe _CategoriasController_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p2/AcessoDados/AcessoDados.API/Controllers/CategoriasController.cs).
 2. Através do _NuGet_ adicione o pacote _Swashbuckle.AspNetCore_.
-3. Vamos alterar o arquivo _Startup.cs_, para configurar o swagger na aplicação.   [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p1...topicos/t4/p2#diff-85ace1d345cf77bca9c2f680739c3860)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p2/AcessoDados/AcessoDados.API/Startup.cs).
+3. Vamos alterar o arquivo _Startup.cs_, para configurar o swagger na aplicação.   [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p1...topicos/t4/p2#diff-5cc4d69e8b4b1b78ecb7a4a91031065d)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p2/AcessoDados/AcessoDados.API/Startup.cs).
+
+Execute o projeto, e acesse _/swagger_ para ver a API publicada.
 
 ## Passo a Passo 3 - Repositório com Injeção de Dependências
+
+Vamos alterar os repositórios usar a estrutura de injeção de dependência, ter algumas simplificações, e conseguir ter acesso ao usuário que está logado.
+
+### Projeto AcessoDados.DAL
+1. Vamos alterar o arquivo _RepositorioComum.cs_, para este usar a dependência de usuário logado.  [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p2...topicos/t4/p3)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p3/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioComum.cs).
+2. Vamos Deletar o arquivo _RepositorioCategoria.cs_, por ser redundante.
+3. Vamos atualizar o arquivo  _RepositorioVideos.cs_, para herdar a dependência. 
+[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p2...topicos/t4/p3)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p3/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioVideos.cs).
+
+### Projeto AcessoDados.BLL
+1. Vamos atualizar o arquivo _CategoriaService_, para utilizar a estrutura de injeção de dependência através do construtor. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p2/AcessoDados/AcessoDados.BLL/Services/CategoriaService.cs).
+
+
+### Projeto AcessoDados.API
+1. Vamos alterar o arquivo _Startup.cs_, para configurar as injeções de dependência.  [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p2...topicos/t4/p3#diff-5cc4d69e8b4b1b78ecb7a4a91031065d)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p3/AcessoDados/AcessoDados.API/Startup.cs).
+2. Vamos alterar a classe _CategoriasController_, para usar a estrutura de injeção de dependências. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p2/AcessoDados/AcessoDados.API/Controllers/CategoriasController.cs).
+
+### Projeto AcessoDados.ConsoleApp
+1. Vamos alterar o arquivo _Program.cs_, para remover erros de compilação   [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p2...topicos/t4/p3#diff-85ace1d345cf77bca9c2f680739c3860)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p3/AcessoDados/AcessoDados.ConsoleApp/Program.cs).
+
+Execute o projeto, e acesse _/swagger_ para ver a API publicada.
 
 ## PAsso a Passo 4 - API de Vídeos
