@@ -79,7 +79,7 @@ Vamos alterar os repositórios usar a estrutura de injeção de dependência, te
 
 ### Projeto AcessoDados.API
 1. Vamos alterar o arquivo _Startup.cs_, para configurar as injeções de dependência.  [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p2...topicos/t4/p3#diff-5cc4d69e8b4b1b78ecb7a4a91031065d)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p3/AcessoDados/AcessoDados.API/Startup.cs).
-2. Vamos alterar a classe _CategoriasController_, para usar a estrutura de injeção de dependências. [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p2...topicos/t4/p3#diff-8485c0093783224dfdc8de4d91ce63dd)[Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p3/AcessoDados/AcessoDados.API/Controllers/CategoriasController.cs).
+2. Vamos alterar a classe _CategoriasController_, para usar a estrutura de injeção de dependências. [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p2...topicos/t4/p3#diff-8485c0093783224dfdc8de4d91ce63dd) [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p3/AcessoDados/AcessoDados.API/Controllers/CategoriasController.cs).
 
 
 
