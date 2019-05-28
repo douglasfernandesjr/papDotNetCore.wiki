@@ -59,7 +59,7 @@ Vamos criar um exemplo de extensão do repositório padrão.
 
 ### Projeto AcessoDados.DAL
 1. Vamos começar no projeto _AcessoDados.DAL_.
-2. Na pasta _EntityCodeFirst_, crie a classe _RepositorioVideos_. [Arquivo Final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t3/p2/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioVideos.cs).
+2. Na pasta _EntityCodeFirst_, crie a classe _RepositorioVideos_. [Arquivo Final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t3/p4/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioVideos.cs).
 
 ### Projeto AcessoDados.ConsoleApp
 1. Vamos alterar o projeto _AcessoDados.ConsoleApp_.
