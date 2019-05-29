@@ -77,7 +77,7 @@ Vamos alterar os repositórios usar a estrutura de injeção de dependência, te
 [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p2...topicos/t4/p3#diff-6077b056fccf080584a9d4fe482aa22c)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p3/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioVideos.cs).
 
 ### Projeto AcessoDados.BLL
-1. Vamos atualizar o arquivo _CategoriaService_, para utilizar a estrutura de injeção de dependência através do construtor.[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p2...topicos/t4/p3#diff-85dd2432c8a200cc66725acb18da2a46) [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p2/AcessoDados/AcessoDados.BLL/Services/CategoriaService.cs).
+1. Vamos atualizar o arquivo _CategoriaService_, para utilizar a estrutura de injeção de dependência através do construtor.[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p2...topicos/t4/p3#diff-85dd2432c8a200cc66725acb18da2a46) [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p3/AcessoDados/AcessoDados.BLL/Services/CategoriaService.cs).
 
 ### Projeto AcessoDados.API
 1. Vamos alterar o arquivo _Startup.cs_, para configurar as injeções de dependência.  [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p2...topicos/t4/p3#diff-5cc4d69e8b4b1b78ecb7a4a91031065d)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p3/AcessoDados/AcessoDados.API/Startup.cs).
