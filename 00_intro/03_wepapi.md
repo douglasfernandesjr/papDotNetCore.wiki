@@ -59,7 +59,7 @@ Vamos criar nossa primeira API, de Listagem de categorias
 ### Projeto AcessoDados.API
 1. Dentro da pasta _Controllers_, adicione a classe _CategoriasController_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p2/AcessoDados/AcessoDados.API/Controllers/CategoriasController.cs).
 2. Através do _NuGet_ adicione o pacote _Swashbuckle.AspNetCore_.
-3. Vamos alterar o arquivo _Startup.cs_, para configurar o swagger na aplicação.   [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p1...topicos/t4/p2#diff-5cc4d69e8b4b1b78ecb7a4a91031065d)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p2/AcessoDados/AcessoDados.API/Startup.cs).
+3. Vamos alterar o arquivo _Startup.cs_, para configurar o swagger na aplicação. [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p1...topicos/t4/p2#diff-5cc4d69e8b4b1b78ecb7a4a91031065d)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p2/AcessoDados/AcessoDados.API/Startup.cs).
 
 Execute o projeto, e acesse _/swagger_ para ver a API publicada.
 
