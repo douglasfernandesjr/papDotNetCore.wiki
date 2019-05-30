@@ -32,7 +32,42 @@ Vamos criar nosso primeiros testes de integração.
 2. Dentro da pasta _Integration_, adicione a classe _CategoriasControllerTests_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p2/AcessoDados/AcessoDados.Tests/Integration/CategoriasControllerTests.cs).
 3. Dentro da pasta _Integration_, adicione a classe _VideosControllerTests_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p2/AcessoDados/AcessoDados.Tests/Integration/VideosControllerTests.cs).
 
+**Atenção** verifique que existem testes que não são válidos, desta forma encontramos erros em nossa aplicação.
+
+Branch final [topicos/t5/p2](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t5/p2).
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p1...topicos/t5/p2).
 
 ## Passo a Passo 3 - Testando a BLL através de Testes Unitários
 
+### Projeto AcessoDados.Testes
+1. Adicione a pasta _Unit_. 
+2. Dentro da pasta _Unit_, adicione a classe _BLLServiceBase_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p3/AcessoDados/AcessoDados.Tests/Unit/BLLServiceBase.cs).
+3. Dentro da pasta _Unit_, adicione a classe _CategoriaServiceTests_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p3/AcessoDados/AcessoDados.Tests/Unit/CategoriaServiceTests.cs).
+4. Dentro da pasta _Unit_, adicione a classe _VideoServiceTests_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p3/AcessoDados/AcessoDados.Tests/Unit/VideoServiceTests.cs).
+
+**Atenção** verifique que existem testes que não são válidos, desta forma encontramos erros em nossa aplicação.
+
+Branch final [topicos/t5/p3](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t5/p3).
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p2...topicos/t5/p3).
+
 ## Passo a Passo 4 - TDD
+Agora vamos fazer as correções necessárias.
+
+### Projeto AcessoDados.DAL
+1. Vamos atualizar o arquivo  _RepositorioComum.cs_, para adicionar um novo método. 
+[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioComum.cs).
+2. Vamos atualizar o arquivo  _RepositorioVideos.cs_, para fazer as validações necessárias. 
+[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4)   [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioVideos.cs).
+
+### Projeto AcessoDados.BLL
+1. Vamos atualizar o arquivo  _VideoService.cs_, para fazer as validações necessárias
+[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4)   [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.BLL/Services/VideoService.cs).
+
+### Projeto AcessoDados.API
+1. Vamos atualizar o arquivo  _VideosController.cs_, para fazer as validações necessárias.[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4) [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.API/Controllers/VideosController.cs).
+
+### Projeto AcessoDados.Tests
+1.  Vamos atualizar o arquivo  _VideoServiceTests.cs_, para instanciar corretamente o repositório.[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4) [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.Tests/Unit/VideoServiceTests.cs).
+
+Branch final [topicos/t5/p4](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t5/p4).
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4).
