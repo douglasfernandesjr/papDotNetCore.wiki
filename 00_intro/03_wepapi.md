@@ -97,11 +97,10 @@ Para ver as alterações completas [DIFF das alterações](https://github.com/do
 Vamos criar nossa primeira API, de Listagem de categorias
 
 ### Projeto AcessoDados.DL
-1. Adicione a pasta _API_. 
-2. Dentro da pasta _API_, Adicione a pasta _Request_. 
-3. Dentro da pasta _API.Request_, adicione a classe _VideoCreateRequest_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p4/AcessoDados/AcessoDados.DL/API/Request/VideoCreateRequest.cs).
-4. Dentro da pasta _API.Response_, adicione a classe _ResponsavelResponseModel_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p4/AcessoDados/AcessoDados.DL/API/Response/ResponsavelResponseModel.cs).
-5. Dentro da pasta _API.Response_, adicione a classe _VideoResponseModel_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p4/AcessoDados/AcessoDados.DL/API/Response/VideoResponseModel.cs).
+1. Dentro da pasta _API_, Adicione a pasta _Request_. 
+2. Dentro da pasta _API.Request_, adicione a classe _VideoCreateRequest_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p4/AcessoDados/AcessoDados.DL/API/Request/VideoCreateRequest.cs).
+3. Dentro da pasta _API.Response_, adicione a classe _ResponsavelResponseModel_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p4/AcessoDados/AcessoDados.DL/API/Response/ResponsavelResponseModel.cs).
+4. Dentro da pasta _API.Response_, adicione a classe _VideoResponseModel_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t4/p4/AcessoDados/AcessoDados.DL/API/Response/VideoResponseModel.cs).
 
 ### Projeto AcessoDados.DAL
 3. Vamos atualizar o arquivo  _RepositorioVideos.cs_, para criar um novo método de listagem. 

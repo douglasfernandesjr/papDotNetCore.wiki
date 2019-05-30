@@ -44,6 +44,8 @@ Para ver as alterações completas [DIFF das alterações](https://github.com/do
 2. Dentro da pasta _Unit_, adicione a classe _BLLServiceBase_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p3/AcessoDados/AcessoDados.Tests/Unit/BLLServiceBase.cs).
 3. Dentro da pasta _Unit_, adicione a classe _CategoriaServiceTests_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p3/AcessoDados/AcessoDados.Tests/Unit/CategoriaServiceTests.cs).
 4. Dentro da pasta _Unit_, adicione a classe _VideoServiceTests_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p3/AcessoDados/AcessoDados.Tests/Unit/VideoServiceTests.cs).
+5. Adicione o projeto _AcessoDados.BLL_ como referência.
+6. Adicione o projeto _AcessoDados.DAL_ como referência.
 
 **Atenção** verifique que existem testes que não são válidos, desta forma encontramos erros em nossa aplicação.
 
