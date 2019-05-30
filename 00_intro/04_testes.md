@@ -55,19 +55,19 @@ Agora vamos fazer as correções necessárias.
 
 ### Projeto AcessoDados.DAL
 1. Vamos atualizar o arquivo  _RepositorioComum.cs_, para adicionar um novo método. 
-[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioComum.cs).
+[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4#diff-a164c9f0e0c054b12a5016d79c825efe)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioComum.cs).
 2. Vamos atualizar o arquivo  _RepositorioVideos.cs_, para fazer as validações necessárias. 
-[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4)   [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioVideos.cs).
+[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4#diff-6077b056fccf080584a9d4fe482aa22c)   [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioVideos.cs).
 
 ### Projeto AcessoDados.BLL
 1. Vamos atualizar o arquivo  _VideoService.cs_, para fazer as validações necessárias
-[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4)   [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.BLL/Services/VideoService.cs).
+[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4#diff-a51b284a86a18c6e16eab02e56a6141d)   [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.BLL/Services/VideoService.cs).
 
 ### Projeto AcessoDados.API
-1. Vamos atualizar o arquivo  _VideosController.cs_, para fazer as validações necessárias.[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4) [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.API/Controllers/VideosController.cs).
+1. Vamos atualizar o arquivo  _VideosController.cs_, para fazer as validações necessárias.[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4#diff-605ae825b97912f12cfc0f33fb9921c4) [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.API/Controllers/VideosController.cs).
 
 ### Projeto AcessoDados.Tests
-1.  Vamos atualizar o arquivo  _VideoServiceTests.cs_, para instanciar corretamente o repositório.[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4) [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.Tests/Unit/VideoServiceTests.cs).
+1.  Vamos atualizar o arquivo  _VideoServiceTests.cs_, para instanciar corretamente o repositório.[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4#diff-9af738df6c20e8c182980c63ded0563a) [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.Tests/Unit/VideoServiceTests.cs).
 
 Branch final [topicos/t5/p4](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t5/p4).
 Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4).
