@@ -4,6 +4,43 @@ Vamos criar alguns exemplos simples para a execução de Testes em projetos ASP.
 
 Começamos este passo na branch [topicos/t4/p4](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t4/p4).
 
+
+## Passo a Passo 0 - Usando a Injeção de dependência
+
+Antes de continuarmos, devemos abstrair nossas implementações para podemos simplificar nosso teste.
+
+Vamos começar criando as classes de interface para os nossos repositórios
+
+### Criando interfaces
+
+1. Vá para a pasta EntityCodeFirst
+
+2. Adicione a interface _IRepositorioComum_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p0/AcessoDados/AcessoDados.DAL/EntityCodeFirst/IRepositorioComum.cs).
+
+3. Adicione a interface _IRepositorioVideos_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p0/AcessoDados/AcessoDados.DAL/EntityCodeFirst/IRepositorioVideos.cs).
+
+
+### Atualizando os repositórios
+
+1. Vamos atualizar o arquivo  _RepositorioComum.cs_, para adicionar a interface. 
+[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p4...topicos/t5/p0#diff-a164c9f0e0c054b12a5016d79c825efe)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p0/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioComum.cs).
+2. Vamos atualizar o arquivo  _RepositorioVideos.cs_, para adicionar a interface. 
+[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p4...topicos/t5/p0#diff-6077b056fccf080584a9d4fe482aa22c)   [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p0/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioVideos.cs).
+
+### Atualizando a injeção de dependência
+
+1. No projeto de API
+-  Vamos atualizar as injeções do repositório no arquivo _Startup.cs_. [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p4...topicos/t5/p0#diff-5cc4d69e8b4b1b78ecb7a4a91031065d)
+
+2. No projeto de BLL, vamos atualizar os serviços
+-  Atualizar o _CategoriaService_. [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p4...topicos/t5/p0#diff-85dd2432c8a200cc66725acb18da2a46)
+-  Atualizar o _VideoService_. [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p4...topicos/t5/p0#diff-a51b284a86a18c6e16eab02e56a6141d)
+
+
+Branch final [topicos/t5/p0](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t5/p0).
+Para ver as alterações completas [DIFF das alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t4/p4...topicos/t5/p0).
+
+
 ## Passo a Passo 1 - Configuração do Projeto
 Vamos começar criando o projeto de testes.
 
