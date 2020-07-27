@@ -54,7 +54,7 @@ Vamos começar criando o projeto de testes.
 4. Clique no projeto _AcessoDados.Tests, com o botão direto, escolha a opção _Unload Project_.
 5. Clique no projeto _AcessoDados.Tests, com o botão direto, escolha a opção _Edit AcessoDados.Tests.csproj_
 -  Mude a linha: `<Project Sdk="Microsoft.NET.Sdk">` para `<Project Sdk="Microsoft.NET.Sdk.Web">`.
--  Adicione a linha `<PackageReference Include="Microsoft.AspNetCore.App" />`, dentro da tag _< ItemGroup >_
+-  Adicione a linha `<PackageReference Include="Microsoft.AspNetCore.App" />`, dentro da tag `<ItemGroup>`
 - [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p0...topicos/t5/p1#diff-90a222b82d6d256459082f4dc008efc8)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p1/AcessoDados/AcessoDados.Tests/AcessoDados.Tests.csproj).
 
 Branch final [topicos/t5/p1](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t5/p1).
@@ -93,9 +93,11 @@ Para ver as alterações completas [DIFF das alterações](https://github.com/do
 Agora vamos fazer as correções necessárias.
 
 ### Projeto AcessoDados.DAL
-1. Vamos atualizar o arquivo  _RepositorioComum.cs_, para adicionar um novo método. 
+1. Vamos atualizar o arquivo  _IRepositorioComum.cs_, para adicionar um novo método. 
+[DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4#diff-ed764fe8b074c997c7fb9065a1885cd0)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.DAL/EntityCodeFirst/IRepositorioComum.cs).
+2. Vamos atualizar o arquivo  _RepositorioComum.cs_, para adicionar um novo método. 
 [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4#diff-a164c9f0e0c054b12a5016d79c825efe)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioComum.cs).
-2. Vamos atualizar o arquivo  _RepositorioVideos.cs_, para fazer as validações necessárias. 
+3. Vamos atualizar o arquivo  _RepositorioVideos.cs_, para fazer as validações necessárias. 
 [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p3...topicos/t5/p4#diff-6077b056fccf080584a9d4fe482aa22c)   [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p4/AcessoDados/AcessoDados.DAL/EntityCodeFirst/RepositorioVideos.cs).
 
 ### Projeto AcessoDados.BLL
