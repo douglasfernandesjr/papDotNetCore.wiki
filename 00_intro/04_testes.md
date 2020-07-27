@@ -54,7 +54,7 @@ Vamos começar criando o projeto de testes.
 4. Clique no projeto _AcessoDados.Tests, com o botão direto, escolha a opção _Unload Project_.
 5. Clique no projeto _AcessoDados.Tests, com o botão direto, escolha a opção _Edit AcessoDados.Tests.csproj_
 -  Mude a linha: `<Project Sdk="Microsoft.NET.Sdk">` para `<Project Sdk="Microsoft.NET.Sdk.Web">`.
--  Adicione a linha> `<PackageReference Include="Microsoft.AspNetCore.App" />`, dentro da tag _ <ItemGroup>_
+-  Adicione a linha `<PackageReference Include="Microsoft.AspNetCore.App" />`, dentro da tag _< ItemGroup >_
 - [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p0...topicos/t5/p1#diff-90a222b82d6d256459082f4dc008efc8)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p1/AcessoDados/AcessoDados.Tests/AcessoDados.Tests.csproj).
 
 Branch final [topicos/t5/p1](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t5/p1).
