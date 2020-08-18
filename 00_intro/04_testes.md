@@ -51,10 +51,10 @@ Vamos começar criando o projeto de testes.
 -  _Microsoft.AspNetCore.Mvc.Testing_ versão _2.1.3_
 -  _Moq_
 3. Adicione a referência ao projeto **AcessoDados.API** no projeto **AcessoDados.Tests**.
+
+**Importante**: Os passos 4 e 5 somente são necessários na versão 2.x do AspNetCore, na versão 3.x não precisam ser feitos.
+
 4. Clique no projeto _AcessoDados.Tests, com o botão direto, escolha a opção _Unload Project_.
-
-**Importante**: Este passo somente é necessário na versão 2.x do AspNetCore, na versão 3.x não precisa ser feito.
-
 5. Clique no projeto _AcessoDados.Tests, com o botão direto, escolha a opção _Edit AcessoDados.Tests.csproj_
 -  Mude a linha: `<Project Sdk="Microsoft.NET.Sdk">` para `<Project Sdk="Microsoft.NET.Sdk.Web">`.
 -  Adicione a linha `<PackageReference Include="Microsoft.AspNetCore.App" />`, dentro da tag `<ItemGroup>`
