@@ -51,13 +51,12 @@ Vamos começar criando o projeto de testes.
 -  _Microsoft.AspNetCore.Mvc.Testing_ versão _2.1.3_
 -  _Moq_
 3. Adicione a referência ao projeto **AcessoDados.API** no projeto **AcessoDados.Tests**.
-
-**Importante**: Os passos 4 e 5 somente são necessários na versão 2.x do AspNetCore, na versão 3.x não precisam ser feitos.
-
 4. Clique no projeto _AcessoDados.Tests, com o botão direto, escolha a opção _Unload Project_.
 5. Clique no projeto _AcessoDados.Tests, com o botão direto, escolha a opção _Edit AcessoDados.Tests.csproj_
--  Mude a linha: `<Project Sdk="Microsoft.NET.Sdk">` para `<Project Sdk="Microsoft.NET.Sdk.Web">`.
--  Adicione a linha `<PackageReference Include="Microsoft.AspNetCore.App" />`, dentro da tag `<ItemGroup>`
+- 5.1 Mude a linha: `<Project Sdk="Microsoft.NET.Sdk">` para `<Project Sdk="Microsoft.NET.Sdk.Web">`. (Permite debuggar os testes integrados)
+
+**Importante**: O passo 5.2  somente é necessário na versão 2.x do AspNetCore, na versão 3.x não precisam ser feitos.
+- 5.2 Adicione a linha `<PackageReference Include="Microsoft.AspNetCore.App" />`, dentro da tag `<ItemGroup>`
 - [DIFF alterações](https://github.com/douglasfernandesjr/papDotNetCore/compare/topicos/t5/p0...topicos/t5/p1#diff-90a222b82d6d256459082f4dc008efc8)  [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p1/AcessoDados/AcessoDados.Tests/AcessoDados.Tests.csproj).
 
 Branch final [topicos/t5/p1](https://github.com/douglasfernandesjr/papDotNetCore/tree/topicos/t5/p1).
@@ -84,8 +83,6 @@ Para ver as alterações completas [DIFF das alterações](https://github.com/do
 2. Dentro da pasta _Unit_, adicione a classe _BLLServiceBase_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p3/AcessoDados/AcessoDados.Tests/Unit/BLLServiceBase.cs).
 3. Dentro da pasta _Unit_, adicione a classe _CategoriaServiceTests_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p3/AcessoDados/AcessoDados.Tests/Unit/CategoriaServiceTests.cs).
 4. Dentro da pasta _Unit_, adicione a classe _VideoServiceTests_. [Arquivo final](https://github.com/douglasfernandesjr/papDotNetCore/blob/topicos/t5/p3/AcessoDados/AcessoDados.Tests/Unit/VideoServiceTests.cs).
-5. Adicione o projeto _AcessoDados.BLL_ como referência.
-6. Adicione o projeto _AcessoDados.DAL_ como referência.
 
 **Atenção** verifique que existem testes que não são válidos, desta forma encontramos erros em nossa aplicação.
 
