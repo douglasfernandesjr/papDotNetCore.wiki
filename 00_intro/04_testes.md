@@ -52,6 +52,9 @@ Vamos começar criando o projeto de testes.
 -  _Moq_
 3. Adicione a referência ao projeto **AcessoDados.API** no projeto **AcessoDados.Tests**.
 4. Clique no projeto _AcessoDados.Tests, com o botão direto, escolha a opção _Unload Project_.
+
+**Importante**: Este passo somente é necessário na versão 2.x do AspNetCore, na versão 3.x não precisa ser feito.
+
 5. Clique no projeto _AcessoDados.Tests, com o botão direto, escolha a opção _Edit AcessoDados.Tests.csproj_
 -  Mude a linha: `<Project Sdk="Microsoft.NET.Sdk">` para `<Project Sdk="Microsoft.NET.Sdk.Web">`.
 -  Adicione a linha `<PackageReference Include="Microsoft.AspNetCore.App" />`, dentro da tag `<ItemGroup>`
